@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Senin İçin</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ANA ALAN -->
+  <div class="container">
+    <div class="box">
+      <h1>🌸 Senin İçin 🌸</h1>
+      <p>Kalbimden gelen küçük bir sürpriz</p>
+
+      <!-- BUTON -->
+      <button id="playBtn">▶ Başlat</button>
+
+      <!-- PROGRESS BAR -->
+      <input
+        type="range"
+        id="progress"
+        value="0"
+        min="0"
+        max="100"
+      >
+    </div>
+  </div>
+
+  <!-- ❤️ KALPLER -->
+  <div class="heart" style="left:10%">❤️</div>
+  <div class="heart" style="left:30%; animation-delay:2s">❤️</div>
+  <div class="heart" style="left:50%; animation-delay:4s">❤️</div>
+  <div class="heart" style="left:70%; animation-delay:1s">❤️</div>
+  <div class="heart" style="left:90%; animation-delay:3s">❤️</div>
+
+  <!-- ❄ KAR -->
+  <div class="snow" style="left:5%">❄</div>
+  <div class="snow" style="left:25%; animation-delay:2s">❄</div>
+  <div class="snow" style="left:45%; animation-delay:4s">❄</div>
+  <div class="snow" style="left:65%; animation-delay:1s">❄</div>
+  <div class="snow" style="left:85%; animation-delay:3s">❄</div>
+
+  <!-- ANA SES -->
+  <audio id="audio" src="audio/message.mp3"></audio>
+
+  <!-- ARKA PLAN SESİ -->
+  <audio
+    id="bgAudio"
+    src="audio/background.mp3"
+    autoplay
+    loop
+    muted
+  ></audio>
+
+  <!-- JS -->
+  <script src="js/app.js"></script>
+</body>
+</html>
